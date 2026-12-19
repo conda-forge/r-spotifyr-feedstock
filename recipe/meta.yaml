@@ -3,7 +3,7 @@
 
 package:
   name: r-spotifyr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 5250bd80f2645770671031ad5c5170ecb6640ae8e3998d4e4da989017c8061ba
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
